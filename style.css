@@ -1,0 +1,30 @@
+body{
+    margin:0;
+background-color: black;
+}
+.container{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height:100vh;
+
+}
+#input{
+    height:2rem;
+    border-radius:1rem;
+border:2px solid rgb(137, 55, 96);
+outline:none;
+background:black;
+}
+@keyframes pulse{
+    0%{
+     box-shadow:0 0 5px hotpink;}
+    50%{
+  box-shadow:0 0 20px rgb(194, 19, 106);}
+    100%{
+     box-shadow:0 0 5px hotpink;}
+}
+#input:focus{
+    animation:pulse 1s infinite;
+   
+}
